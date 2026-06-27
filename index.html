@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dhanya | Portfolio</title>
+<style>
+  /* Reset some default browser spacing */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #222;
+    line-height: 1.6;
+  }
+
+  header {
+    background-color: #1a1a2e;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+  header p {
+  margin-bottom: 25px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  padding: 8px 16px;
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 20px;
+  transition: background-color 0.2s ease;
+}
+
+nav a:hover {
+  background-color: rgba(255,255,255,0.15);
+}
+
+  section {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+
+  section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    border-bottom: 3px solid #1a1a2e;
+    display: inline-block;
+    padding-bottom: 5px;
+  }
+
+  #skills ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+  }
+
+  #skills li {
+    background-color: #1a1a2e;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+  }
+
+  .project-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+
+  .project-card h3 {
+    margin-bottom: 8px;
+    color: #1a1a2e;
+  }
+
+  #contact p {
+    margin-bottom: 8px;
+  }
+  .profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+  margin-bottom: 15px;
+ }
+  @media (max-width: 600px) {
+  header {
+    padding: 40px 15px;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  section h2 {
+    font-size: 1.5rem;
+  }
+
+  #skills ul {
+    justify-content: center;
+  }
+}
+</style>
+</head>
+<body>
+
+  <!-- Header / Intro -->
+  <header>
+    <img src="profile.jpg" alt="Dhanyashree A" class="profile-pic">
+     <h1>Dhanyashree A</h1>
+    <p>Computer Science Engineering Student</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+  </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a CS engineering student interested in software development,
+      algorithms, and building things that work. Currently learning
+      and building projects as I go.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Python</li>
+      <li>Java</li>
+      <li>HTML / CSS</li>
+      <li>SQL / DBMS</li>
+      <li>Data Structures & Algorithms</li>
+    </ul>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+      <h3>Perrsonal portfolio1</h3>
+      <p>One-A complete overview of myself.</p>
+    </div>
+
+    <div class="project-card">
+      <h3> BMI Indicator</h3>
+      <p>One-easily calculates the body mass index .</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: 17adhanya@gmail.com</p>
+    <p>LinkedIn: https://www.linkedin.com/in/dhanyaaa17</p>
+    <p>GitHub: https://github.com/DHANYASHREEA</p>
+  </section>
+
+</body>
+</html>
